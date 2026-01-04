@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeGrow | Finance, Health, Career & Digital Marketing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #f4f6f8; color: #333; line-height: 1.6; }
+
+    header {
+      background: #0a2540;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 { font-size: 1.6rem; }
+
+    nav a {
+      color: #fff;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .hero {
+      background: linear-gradient(120deg, #0a2540, #1d4ed8);
+      color: #fff;
+      padding: 90px 40px;
+      text-align: center;
+    }
+
+    .hero h2 { font-size: 3rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.2rem; max-width: 800px; margin: auto; opacity: 0.95; }
+
+    .container { max-width: 1200px; margin: auto; padding: 60px 40px; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h3 { font-size: 2.2rem; margin-bottom: 10px; }
+    .section-title p { color: #555; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .card h4 { margin-bottom: 12px; font-size: 1.3rem; }
+    .card p { margin-bottom: 20px; color: #555; }
+
+    .card button {
+      background: #1d4ed8;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .card button:hover { background: #0a2540; }
+
+    footer {
+      background: #0a2540;
+      color: #ccc;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>LifeGrow</h1>
+  <nav>
+    <a href="#finance">Finance</a>
+    <a href="#health">Health</a>
+    <a href="#career">Career</a>
+    <a href="#marketing">Digital Marketing</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Build a Better Life</h2>
+  <p>Practical guidance for a strong financial life, healthy lifestyle, career growth, and success in digital marketing.</p>
+</section>
+
+<section id="finance" class="container">
+  <div class="section-title">
+    <h3>Financial Life</h3>
+    <p>Smart money habits for a secure future</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h4>Personal Finance Basics</h4>
+      <p>Learn budgeting, saving, emergency funds, and smart spending habits.</p>
+      <button onclick="readMore('Finance Basics')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Investing & Wealth</h4>
+      <p>Understand stocks, mutual funds, long-term investing, and risk management.</p>
+      <button onclick="readMore('Investing')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Debt Management</h4>
+      <p>Strategies to clear loans, credit cards, and build a debt-free life.</p>
+      <button onclick="readMore('Debt Management')">Read More</button>
+    </div>
+  </div>
+</section>
+
+<section id="health" class="container">
+  <div class="section-title">
+    <h3>Healthy Life</h3>
+    <p>Physical and mental well-being</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h4>Daily Fitness</h4>
+      <p>Simple workouts, walking routines, and consistency tips.</p>
+      <button onclick="readMore('Fitness')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Nutrition & Diet</h4>
+      <p>Balanced meals, hydration, and healthy eating habits.</p>
+      <button onclick="readMore('Nutrition')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Mental Health</h4>
+      <p>Stress management, mindfulness, and work-life balance.</p>
+      <button onclick="readMore('Mental Health')">Read More</button>
+    </div>
+  </div>
+</section>
+
+<section id="career" class="container">
+  <div class="section-title">
+    <h3>Improve Your Career</h3>
+    <p>Grow skills and achieve professional success</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h4>Skill Development</h4>
+      <p>Learn in-demand skills and continuous learning strategies.</p>
+      <button onclick="readMore('Skills')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Productivity</h4>
+      <p>Time management, focus techniques, and goal setting.</p>
+      <button onclick="readMore('Productivity')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Leadership & Growth</h4>
+      <p>Communication, confidence, and leadership mindset.</p>
+      <button onclick="readMore('Leadership')">Read More</button>
+    </div>
+  </div>
+</section>
+
+<section id="marketing" class="container">
+  <div class="section-title">
+    <h3>Digital Marketing</h3>
+    <p>Grow online presence and business impact</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h4>SEO Basics</h4>
+      <p>Improve website ranking and organic traffic.</p>
+      <button onclick="readMore('SEO')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Social Media Marketing</h4>
+      <p>Build brand awareness using social platforms.</p>
+      <button onclick="readMore('Social Media')">Read More</button>
+    </div>
+    <div class="card">
+      <h4>Content & Ads</h4>
+      <p>Create engaging content and run paid campaigns.</p>
+      <button onclick="readMore('Content Marketing')">Read More</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 LifeGrow. Empowering a better life.</p>
+</footer>
+
+<script>
+  function readMore(topic) {
+    alert('This will open a detailed article on: ' + topic);
+  }
+</script>
+
+</body>
+</html>
